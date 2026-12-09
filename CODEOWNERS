@@ -1,0 +1,5 @@
+# Core functionality
+/src/app.py @k1tt3n1
+/src/backend/database.py @k1tt3n1
+/src/backend/routers/auth.py @k1tt3n1
+/src/static/ @k1tt3n1
